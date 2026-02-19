@@ -1,0 +1,50 @@
+{
+  "name": "@lowcode",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "lint:prettier": "prettier --write \"**/*.{js,ts,mjs,cjs,json,tsx,css,scss,less,vue,html,md}\"",
+    "lint:eslint": "eslint . --ext .js,.jsx,.ts,.tsx,.vue",
+    "lint:fix": "eslint . --ext .js,.jsx,.ts,.tsx,.vue --fix",
+    "lint:spellcheck": "cspell lint \"(projects)/**/*.{js,ts,mjs,cjs,json,tsx,css,scss,less,vue,html,md}\"",
+    "commit":"git-cz"
+  },
+  "config":{
+    "commitizen":{
+      "path":"node_modules/cz-git"
+    }
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.29.3",
+  "devDependencies": {
+    "@commitlint/cli": "^20.4.1",
+    "@commitlint/config-conventional": "^20.4.1",
+    "@cspell/dict-lorem-ipsum": "^4.0.5",
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^25.2.3",
+    "commitizen": "^4.3.1",
+    "cspell": "^9.6.4",
+    "cz-git": "^1.12.0",
+    "eslint": "^9.39.2",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-prettier": "^5.5.5",
+    "eslint-plugin-vue": "^10.8.0",
+    "globals": "^17.3.0",
+    "prettier": "^3.8.1",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.56.0",
+    "vite": "^7.3.1"
+  },
+  "engines": {
+    "node": ">=20.14.0",
+    "pnpm": ">=10.15.0"
+  },
+  "dependencies": {
+    "@lowcode/utils": "workspace:*"
+  }
+}
