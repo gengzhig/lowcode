@@ -40,7 +40,7 @@ export default {
       { value: "revert", name: "回滚:代码回滚" },
       { value: "chore", name: "工具:构建过程或辅助工具的变动" },
     ],
-    scopes: ["root", "projects", "library", "app", "utils"],
+    scopes: ["root","前端","后端", "projects", "library", "app", "utils"],
     allowCustomScopes: true,
     skipQuestions: ["body", "footer", "footerPrefix", "breaking"], // 跳过详细描述和底部信息
     messages: {
